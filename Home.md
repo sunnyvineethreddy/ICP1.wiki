@@ -1,12 +1,40 @@
+                                  !!!!Advance Software Engineering ICP 1!!!!
+
 Name: Vineeth Reddy Kottam
 Class Id: 
 Mail-id: vkpcw@mail.umkc.edu
 Professor: Yung Yung Lee
 
-GitHub Installation:
+**# GitHub Installation:**
 
-1. Create Repo
+1. GitHub Remote:
 
+   Creating a repository for remote and cloning into local.
 
-![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/GitHub%20Remote%20and%20cloning.png)
+![](https://github.com/sunnyvineethreddy/ICP1/commit/555eb52dae26dad4b5d32a2cb7308b3a06f6a974)
+
+2. GitHub Local:
+  
+  Creating a path in local to add the cloned file from the remote.
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/GitHub%20Local.png)
+
+3. Committing the changes in Local:
+
+  Committing the changes done in local from the source or documentation folders created.
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Commiting%20the%20changes%20in%20Local.png) 
+
+4. Pushing the changes from local to Remote:
+
+  After committing the file on click of "Push Origin" to move the changes in local to remote.
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Pushing%20the%20changes%20from%20local%20to%20Remote.png)
+
+**Git Shell Installation:**
+
+  Cloning the files from Git Shell and showing the cloned document.
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/GitShell%20Cloning.png)
+ 
 
