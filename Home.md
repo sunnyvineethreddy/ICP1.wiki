@@ -11,7 +11,7 @@ Professor: Yung Yung Lee
 
    Creating a repository for remote and cloning into local.
 
-![](https://github.com/sunnyvineethreddy/ICP1/commit/555eb52dae26dad4b5d32a2cb7308b3a06f6a974)
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/GitHub%20Remote%20and%20cloning.png)
 
 2. GitHub Local:
   
