@@ -36,5 +36,37 @@ Professor: Yung Yung Lee
   Cloning the files from Git Shell and showing the cloned document.
 
 ![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/GitShell%20Cloning.png)
+
+**ZenHub Installation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/ZenHub%20Account%20and%20Extension.png)
+
+**Creately Account Creation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Creately%20Account.png)
+
+**WebStrom Installation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/WebStrom%20Installation.png)
+
+**Brackets Installation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Brackets%20Installation.png)
+
+**Android Studio Installation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Anroid%20Studio%20Installation.png)
+
+**Ionic Node.Js NPM Installation:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Ionic%2CNpm%20and%20Node%20Js.png)
+
+**Jet Brains:**
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/JetBrains%20Account.png)
+
+
+
+
  
 
