@@ -31,6 +31,18 @@ Professor: Yung Yung Lee
 
 ![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Pushing%20the%20changes%20from%20local%20to%20Remote.png)
 
+5. Creating Issues:
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Creating%20Multiple%20Issues.png)
+
+6. Creating Milestone:
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Creating%20Milestone.png)
+
+7. Burndown:
+
+![](https://github.com/sunnyvineethreddy/ICP1/blob/master/Source/Burndown%20chart.png)
+
 **Git Shell Installation:**
 
   Cloning the files from Git Shell and showing the cloned document.
